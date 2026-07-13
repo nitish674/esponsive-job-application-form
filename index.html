@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Application Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-header">
+        <div class="icon-container">
+          <i class="fa-solid fa-briefcase"></i>
+        </div>
+
+        <div class="text-content">
+          <h1>Job Application</h1>
+          <p>Please Fill in Your details to apply for the position</p>
+        </div>
+      </div>
+    
+
+        <div class="form-card">
+
+            <form class="application-form">
+
+                <div class="form-content">
+
+                    <div class="form-group">
+                        <label for="firstname">First Name</label>
+                        <input type="text" name="firstname"  id="firstname" placeholder="Enter First Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastname">Last Name</label>
+                        <input type="text" name="lastname" id="lastname" placeholder="Enter Last Name" required>
+                    </div>
+                    <div class="form-group email-group">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" placeholder="Enter Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="jobrole">Job Role</label>
+                        <div class="dropdown">
+                            <select name="jobrole" required>
+                            
+                                <option value="" selected disabled>Select Job Role</option>
+
+                                <option value="frontend">Frontend Developer</option>
+
+                                <option value="backend">Backend Developer</option>
+
+                                <option value="ui">UI Designer</option>
+
+                                <option value="devops">Devops Engineer</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" name="city" id="city" placeholder="Enter City" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="pincode">Pincode</label>
+                        <input type="number" name="pincode" id="pincode" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="startdate">
+                        StartDate
+                        </label>
+                        <input type="date" name="startdate" id="startdate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cv">Upload Your CV</label>
+                        <input type="file" name="cv" id="cv" required>
+                    </div>
+                    <div class="form-group button-group">
+                        <button type="submit">Apply Now</button>
+                    </div>
+
+                </div>
+
+
+            </form>
+        </div>
+
+        <!-- <footer>
+            <p>
+                <i class="fa-solid fa-user-shield"></i>
+                Your Information is secure and protected</p>
+        </footer> -->
+    </div>
+  </body>
+</html>
